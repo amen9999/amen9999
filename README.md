@@ -38,15 +38,11 @@
 
 | Project | Description | Stack |
 |---|---|---|
-| ☁️ **AWS Infrastructure IaC** | EC2 · S3 · RDS deployment with Terraform + CloudWatch monitoring | AWS · Terraform · PostgreSQL |
-| 🔄 **DevSecOps CI/CD** | Full pipeline with SonarQube · Nexus · Trivy · 7+ Docker services | Jenkins · Docker · Prometheus |
-| 📊 **Centralized Observability Platform** | Production observability stack with infrastructure and application monitoring, centralized logging, Alertmanager email notifications, and automated AWS EC2 CI/CD deployment. | Docker · Flask · Prometheus · Grafana · Loki · Promtail · Alertmanager · AWS · GitHub Actions · ECR · SSM |
+| ☁️ **AWS Infrastructure IaC** | Provisioned AWS infrastructure with Terraform for self-hosted Gitea, featuring private PostgreSQL, secure secrets management, automated S3 backups and CloudWatch alerts. | AWS · Terraform · EC2 · VPC · RDS · S3 · IAM |
+| 🔄 **DevSecOps CI/CD — Achat** | Automated Spring Boot CI/CD pipeline with code-quality analysis, dependency and image vulnerability scanning, artifact management and deployment. | Jenkins · Docker · SonarQube · Nexus · OWASP · Trivy |
+| 📊 **Centralized Observability Platform** | Deployed a monitoring and logging stack with email alerting and automated AWS EC2 deployment through GitHub Actions. | Docker · Flask · Prometheus · Grafana · Loki · Alertmanager · AWS · GitHub Actions |
 
-## 🌍 Languages
 
-🇹🇳 Arabic — Native &nbsp;|&nbsp; 🇫🇷 French — B2 &nbsp;|&nbsp; 🇬🇧 English — B2
-
----
 
 <div align="center">
 
