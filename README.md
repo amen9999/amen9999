@@ -40,7 +40,7 @@
 |---|---|---|
 | ☁️ **AWS Infrastructure IaC** | EC2 · S3 · RDS deployment with Terraform + CloudWatch monitoring | AWS · Terraform · PostgreSQL |
 | 🔄 **DevSecOps CI/CD** | Full pipeline with SonarQube · Nexus · Trivy · 7+ Docker services | Jenkins · Docker · Prometheus |
-| 📊 **Centralized Observability Platform** | Flask app metrics & log pipeline using Promtail, Loki, Prometheus, and Grafana in Docker Compose | Flask · Prometheus · Loki · Grafana |---
+| 📊 **Centralized Observability Platform** | Production observability stack with infrastructure and application monitoring, centralized logging, Alertmanager email notifications, and automated AWS EC2 CI/CD deployment. | Docker · Flask · Prometheus · Grafana · Loki · Promtail · Alertmanager · AWS · GitHub Actions · ECR · SSM |
 
 ## 🌍 Languages
 
