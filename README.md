@@ -35,14 +35,11 @@
 ---
 
 ## 🚀 Featured Projects
-
 | Project | Description | Stack |
 |---|---|---|
-| ☁️ **AWS Infrastructure IaC** | Provisioned AWS infrastructure with Terraform for self-hosted Gitea, featuring private PostgreSQL, secure secrets management, automated S3 backups and CloudWatch alerts. | AWS · Terraform · EC2 · VPC · RDS · S3 · IAM |
+| ☁️ **[AWS Infrastructure IaC]** | Provisioned AWS infrastructure with Terraform for self-hosted Gitea: private PostgreSQL, Secrets Manager, encrypted S3 backups, CloudWatch/SNS alerting and SSH-less access via SSM. Shipped through a DevSecOps GitHub Actions pipeline with OIDC (no stored keys), Checkov scanning and manual approval before apply. | AWS · Terraform · GitHub Actions · OIDC · Checkov · EC2 · VPC · RDS · S3 · IAM |
 | 🔄 **DevSecOps CI/CD — Achat** | Automated Spring Boot CI/CD pipeline with code-quality analysis, dependency and image vulnerability scanning, artifact management and deployment. | Jenkins · Docker · SonarQube · Nexus · OWASP · Trivy |
 | 📊 **Centralized Observability Platform** | Deployed a monitoring and logging stack with email alerting and automated AWS EC2 deployment through GitHub Actions. | Docker · Flask · Prometheus · Grafana · Loki · Alertmanager · AWS · GitHub Actions |
-
-
 
 <div align="center">
 
