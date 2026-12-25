@@ -1,6 +1,6 @@
 # Amen Allah Ben Zaied
 
-Cloud & DevOps engineering student at SESAME University (Tunisia), looking for a 5 to 6 month end-of-studies internship (PFE) starting February 2027.
+Cloud & DevOps engineering student, looking for a 5 to 7 month end-of-studies internship (PFE) starting February 2027.
 
 ## 🛠️ Tech Stack
 
