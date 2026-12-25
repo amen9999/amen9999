@@ -1,14 +1,5 @@
 # Amen Allah Ben Zaied
 
-**Cloud & DevOps engineering student** at SESAME University, Tunisia.
-
-I build and automate infrastructure: AWS with Terraform, GitOps on Kubernetes, CI/CD pipelines and monitoring.
-
-🎯 **Looking for a 5 to 6 month end-of-studies internship (PFE) in Cloud / DevOps, starting February 2027.**
-
-[Portfolio](https://amen9999.github.io) · [Email](mailto:benzayedamen@gmail.com)
-
----
 
 ## 🛠️ Tech Stack
 
