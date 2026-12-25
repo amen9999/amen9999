@@ -1,5 +1,6 @@
 # Amen Allah Ben Zaied
 
+Cloud & DevOps engineering student at SESAME University (Tunisia), looking for a 5 to 6 month end-of-studies internship (PFE) starting February 2027.
 
 ## 🛠️ Tech Stack
 
@@ -39,9 +40,9 @@
 | Project | Description | Stack |
 |---|---|---|
 | ⎈ **[ERPNext GitOps Platform](https://github.com/amen9999/erpnext-gitops)** | ERPNext on Kubernetes (K3s), deployed from Git by ArgoCD: tested images, dev and prod environments, promotion by pull request, encrypted secrets, daily backups and alerting. | Kubernetes · K3s · ArgoCD · Helm · GitHub Actions · Sealed Secrets · Prometheus · Grafana |
-| ☁️ **[AWS Infrastructure IaC](https://github.com/amen9999/aws-infra-terraform)** | Terraform-provisioned AWS infrastructure for self-hosted Gitea with private RDS, encrypted backups and CloudWatch alerting, deployed via a GitHub Actions pipeline (OIDC, Checkov, manual approval). | AWS · Terraform · GitHub Actions · Checkov · EC2 · RDS · S3 |
+| ☁️ **[AWS Infrastructure IaC](https://github.com/amen9999/aws-infra-terraform)** | Terraform-provisioned AWS infrastructure for self-hosted Gitea over HTTPS, with private RDS, daily backups and CloudWatch alerting, deployed via a GitHub Actions pipeline (OIDC, Checkov, manual approval). | AWS · Terraform · GitHub Actions · Checkov · EC2 · RDS · S3 |
 | 🔄 **[DevSecOps CI/CD — Achat](https://github.com/amen9999/AchatDevops)** | Automated Spring Boot CI/CD pipeline with code-quality analysis, dependency and image vulnerability scanning, artifact management and deployment. | Jenkins · Docker · SonarQube · Nexus · OWASP · Trivy |
-| 📊 **[Centralized Observability Platform](https://github.com/amen9999/observability-platform)** | Deployed a monitoring and logging stack with email alerting and automated AWS EC2 deployment through GitHub Actions. | Docker · Flask · Prometheus · Grafana · Loki · Alertmanager · AWS · GitHub Actions |
+| 📊 **[Centralized Observability Platform](https://github.com/amen9999/observability-platform)** | Metrics, logs and email alerts for an application and its host. GitHub Actions tests the application and the alert rules on every push, and can deploy to AWS EC2. | Docker · Flask · Prometheus · Grafana · Loki · Grafana Alloy · Alertmanager · AWS · GitHub Actions |
 
 <div align="center">
 
